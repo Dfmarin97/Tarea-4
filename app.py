@@ -117,8 +117,6 @@ with tab_exp:
     c3.metric("Variación del tamaño (desv. estándar, MW)", f"{dff['capacity_mw'].std():,.1f}")
     c4.metric("Central 'típica' (mediana, MW)", f"{dff['capacity_mw'].median():,.1f}")
     st.info(
-        "Fíjate en que el promedio es mucho mayor que la central típica: hay pocas centrales "
-        "gigantes que suben el promedio, y muchísimas pequeñas."
     )
 
     cols_show = ["name", "country_long", "combustible", "capacity_mw", "commissioning_year", "owner"]
