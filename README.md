@@ -1,6 +1,6 @@
 # ⚡ Centrales eléctricas del mundo: tamaño, combustible y evolución
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_DE_STREAMLIT)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)][(URL_DE_STREAMLIT)](https://tarea-4-f48alrzi6eetpjzn6xuchk.streamlit.app/)
 
 ## Descripción
 
@@ -16,7 +16,7 @@ El dashboard no es un análisis nuevo: son los mismos datos y conclusiones de la
 
 ## Dashboard publicado
 
-👉 **URL_DE_STREAMLIT**
+👉 *[*URL_DE_STREAMLIT](https://tarea-4-f48alrzi6eetpjzn6xuchk.streamlit.app/)**
 
 ## Hallazgos principales
 
