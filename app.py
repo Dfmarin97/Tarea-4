@@ -128,6 +128,7 @@ with tab_exp:
             "capacity_mw": "Capacidad (MW)", "commissioning_year": "Año de inicio", "owner": "Propietario",
         }
     )
+    tabla["Año de inicio"] = tabla["Año de inicio"].round().astype("Int64")
     st.dataframe(tabla.sort_values("Capacidad (MW)", ascending=False), use_container_width=True, height=380)
     st.download_button(
         "Descargar esta selección (CSV)",
